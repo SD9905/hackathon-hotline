@@ -1,0 +1,390 @@
+[
+  {
+    "id": "twilio-voice-ai-2026",
+    "name": "Twilio Voice AI Hackathon",
+    "platform": "Devpost",
+    "url": "https://twilio.devpost.com/",
+    "prize_pool_usd": 30000,
+    "prize_currency": "USD Cash",
+    "top_prize_usd": 7500,
+    "deadline_utc": "2027-01-26T01:00:00Z",
+    "solo_allowed": true,
+    "min_age": 18,
+    "students_only": false,
+    "zero_cost_possible": true,
+    "requires_credit_card": false,
+    "cost_notes": "Free $25 Twilio promo credit upgrades your trial account with Auto Recharge off; no credit card required, Didit ID verification required for the promo code.",
+    "eligible_regions": "Global except sanctioned countries",
+    "excluded_countries": [
+      "Cuba",
+      "Iran",
+      "North Korea",
+      "Syria",
+      "Russia",
+      "Belarus"
+    ],
+    "topics": [
+      "voice-ai",
+      "twilio",
+      "agents",
+      "telephony",
+      "realtime"
+    ],
+    "tracks": [
+      "Track 1: The Voice AI Agent ($7,500 first place)",
+      "Track 2: Creative & Experimental Voice ($7,500 first place)",
+      "Track 3: Real-Time Enterprise & Support ($7,500 first place)"
+    ],
+    "deliverables": [
+      "Working Twilio ConversationRelay or Media Streams voice agent",
+      "Public GitHub repository with setup instructions and open-source license",
+      "Under-3-minute demo video showing a live phone call",
+      "Devpost project story explaining architecture and Twilio usage"
+    ],
+    "judging_criteria": [
+      "Voice Experience & Latency",
+      "Technical Implementation & Twilio Integration",
+      "Creativity & Originality",
+      "Real-World Impact"
+    ],
+    "verified_date": "2026-12-18"
+  },
+  {
+    "id": "cognizant-open-agentic-web-2026",
+    "name": "Open Agentic Web Challenge (Cognizant)",
+    "platform": "Devpost",
+    "url": "https://cognizant-agenticweb.devpost.com/",
+    "prize_pool_usd": 10000,
+    "prize_currency": "USD Cash",
+    "top_prize_usd": 5000,
+    "deadline_utc": "2027-01-11T16:00:00Z",
+    "solo_allowed": true,
+    "min_age": 18,
+    "students_only": false,
+    "zero_cost_possible": true,
+    "requires_credit_card": false,
+    "cost_notes": "100% free using static hosting and free-tier Gemini API key.",
+    "eligible_regions": "Global except sanctioned countries",
+    "excluded_countries": [
+      "Cuba",
+      "Iran",
+      "North Korea",
+      "Syria",
+      "Russia",
+      "Belarus"
+    ],
+    "topics": [
+      "ai-agents",
+      "web",
+      "multi-agent",
+      "open-standards"
+    ],
+    "tracks": [
+      "Grand Prize ($5,000)",
+      "Second Place ($3,000)",
+      "Third Place ($2,000)"
+    ],
+    "deliverables": [
+      "Public agentic website URL with conforming JSON agent-network manifest",
+      "Browser runtime executing the agent network",
+      "Under-2-minute YouTube demo video narrated by the entrant (no AI voiceover)",
+      "Devpost description and screenshots"
+    ],
+    "judging_criteria": [
+      "Technological Implementation",
+      "Design",
+      "Potential Impact",
+      "Quality of the Idea"
+    ],
+    "verified_date": "2026-12-18"
+  },
+  {
+    "id": "cloud9-jetbrains-skys-the-limit-2026",
+    "name": "Cloud9 x JetBrains Sky's the Limit Hackathon",
+    "platform": "Devpost",
+    "url": "https://cloud9.devpost.com/",
+    "prize_pool_usd": 30000,
+    "prize_currency": "USD Cash",
+    "top_prize_usd": 10000,
+    "deadline_utc": "2027-01-12T19:00:00Z",
+    "solo_allowed": true,
+    "min_age": 18,
+    "students_only": false,
+    "zero_cost_possible": true,
+    "requires_credit_card": false,
+    "cost_notes": "Free using public GRID esports data, open-source stack, and JetBrains free community/trial tools.",
+    "eligible_regions": "Global except sanctioned countries",
+    "excluded_countries": [
+      "Cuba",
+      "Iran",
+      "North Korea",
+      "Syria",
+      "Russia",
+      "Belarus"
+    ],
+    "topics": [
+      "esports",
+      "analytics",
+      "ai",
+      "developer-tools"
+    ],
+    "tracks": [
+      "Category 1: VALORANT Coaching Assistant",
+      "Category 2: League of Legends Draft & Strategy",
+      "Bonus: Best AI-Powered Workflow Story ($1,000)"
+    ],
+    "deliverables": [
+      "Public GitHub repository with methodology and AI workflow documentation",
+      "Under-3-minute YouTube demo video",
+      "Devpost submission with screenshots and live demo"
+    ],
+    "judging_criteria": [
+      "Analytical Depth & Accuracy",
+      "Usability for Coaches and Players",
+      "Technical Execution",
+      "Innovation"
+    ],
+    "verified_date": "2026-12-18"
+  },
+  {
+    "id": "stellar-hacks-full-orbit-2026",
+    "name": "Stellar Hacks: Full Orbit",
+    "platform": "DoraHacks",
+    "url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
+    "prize_pool_usd": 10000,
+    "prize_currency": "XLM (10 winning places)",
+    "top_prize_usd": 3000,
+    "deadline_utc": "2026-12-29T20:00:00Z",
+    "solo_allowed": true,
+    "min_age": 18,
+    "students_only": false,
+    "zero_cost_possible": true,
+    "requires_credit_card": false,
+    "cost_notes": "$0 on Stellar Testnet with free Friendbot funding; winners need Didit KYC and a Stellar wallet.",
+    "eligible_regions": "Global except sanctioned countries",
+    "excluded_countries": [
+      "Cuba",
+      "Iran",
+      "North Korea",
+      "Syria",
+      "Russia",
+      "Belarus"
+    ],
+    "topics": [
+      "blockchain",
+      "stellar",
+      "soroban",
+      "payments",
+      "developer-tools"
+    ],
+    "tracks": [
+      "Top 10 Overall Prizes ($3,000 for 1st down to $400 for 10th in XLM)"
+    ],
+    "deliverables": [
+      "Deployed Soroban smart contract or developer tool on Stellar Testnet",
+      "Public GitHub repository with README",
+      "DoraHacks BUIDL submission (demo video optional)"
+    ],
+    "judging_criteria": [
+      "Technical Execution on Stellar",
+      "Ecosystem Utility",
+      "User Experience",
+      "Originality"
+    ],
+    "verified_date": "2026-12-18"
+  },
+  {
+    "id": "elysium-precompiles-2027",
+    "name": "Elysium Precompiles Hackathon (Kinetiq)",
+    "platform": "TAIKAI",
+    "url": "https://taikai.network/",
+    "prize_pool_usd": 100000,
+    "prize_currency": "USD + KNTQ split",
+    "top_prize_usd": 50000,
+    "deadline_utc": "2027-02-05T04:59:00Z",
+    "solo_allowed": true,
+    "min_age": 18,
+    "students_only": false,
+    "zero_cost_possible": true,
+    "requires_credit_card": false,
+    "cost_notes": "Building starts Jan 21, 2027 on testnet at $0 cost.",
+    "eligible_regions": "Global except sanctioned countries",
+    "excluded_countries": [
+      "Cuba",
+      "Iran",
+      "North Korea",
+      "Syria",
+      "Russia",
+      "Belarus"
+    ],
+    "topics": [
+      "blockchain",
+      "defi",
+      "precompiles",
+      "smart-contracts"
+    ],
+    "tracks": [
+      "Main Track: $50,000 first, $30,000 second, $20,000 third"
+    ],
+    "deliverables": [
+      "Working precompile integration on testnet",
+      "Public GitHub repository",
+      "Demo video and architecture writeup"
+    ],
+    "judging_criteria": [
+      "Technical Innovation",
+      "Security & Correctness",
+      "Ecosystem Impact"
+    ],
+    "verified_date": "2026-12-18"
+  },
+  {
+    "id": "pico-space-program-2026",
+    "name": "Build with AI - PICO Space Program",
+    "platform": "Devpost",
+    "url": "https://devpost.com/hackathons",
+    "prize_pool_usd": 65000,
+    "prize_currency": "USD Cash",
+    "top_prize_usd": 25000,
+    "deadline_utc": "2027-01-20T22:00:00Z",
+    "solo_allowed": true,
+    "min_age": 18,
+    "students_only": false,
+    "zero_cost_possible": true,
+    "requires_credit_card": false,
+    "cost_notes": "Free SDKs, but strictly limited to US, Canada, EU/EEA, UK, Switzerland, and Turkiye.",
+    "eligible_regions": "US, Canada, EU/EEA, UK, Switzerland, Turkiye only",
+    "allowed_countries": [
+      "United States",
+      "US",
+      "USA",
+      "Canada",
+      "United Kingdom",
+      "UK",
+      "Switzerland",
+      "Turkiye",
+      "Turkey",
+      "Germany",
+      "France",
+      "Spain",
+      "Italy",
+      "Netherlands",
+      "Poland",
+      "Sweden",
+      "Ireland",
+      "Portugal"
+    ],
+    "excluded_countries": [
+      "Israel",
+      "Cuba",
+      "Iran",
+      "North Korea",
+      "Syria",
+      "Russia"
+    ],
+    "topics": [
+      "xr",
+      "ai",
+      "spatial-computing"
+    ],
+    "tracks": [
+      "Main Spatial AI Track"
+    ],
+    "deliverables": [
+      "Working PICO spatial AI prototype",
+      "Demo video",
+      "GitHub repo"
+    ],
+    "judging_criteria": [
+      "Innovation",
+      "Spatial UX",
+      "Technical Depth"
+    ],
+    "verified_date": "2026-12-18"
+  },
+  {
+    "id": "syntax-hacks-2026",
+    "name": "Syntax Hacks 2026",
+    "platform": "Devpost",
+    "url": "https://devpost.com/hackathons",
+    "prize_pool_usd": 9420,
+    "prize_currency": "USD Prizes",
+    "top_prize_usd": 2500,
+    "deadline_utc": "2026-12-30T23:59:00Z",
+    "solo_allowed": true,
+    "min_age": 14,
+    "students_only": true,
+    "zero_cost_possible": true,
+    "requires_credit_card": false,
+    "cost_notes": "Free to enter, but restricted to currently enrolled students only.",
+    "eligible_regions": "Global students",
+    "excluded_countries": [
+      "Cuba",
+      "Iran",
+      "North Korea",
+      "Syria"
+    ],
+    "topics": [
+      "general",
+      "web",
+      "ai",
+      "students"
+    ],
+    "tracks": [
+      "General Student Track"
+    ],
+    "deliverables": [
+      "Public repo",
+      "Demo video"
+    ],
+    "judging_criteria": [
+      "Creativity",
+      "Execution",
+      "Impact"
+    ],
+    "verified_date": "2026-12-18"
+  },
+  {
+    "id": "cloud-enterprise-voice-2026",
+    "name": "Cloud GPU Voice & Realtime Challenge",
+    "platform": "Devpost",
+    "url": "https://devpost.com/hackathons",
+    "prize_pool_usd": 15000,
+    "prize_currency": "USD Cash",
+    "top_prize_usd": 7500,
+    "deadline_utc": "2027-01-18T23:00:00Z",
+    "solo_allowed": false,
+    "min_age": 18,
+    "students_only": false,
+    "zero_cost_possible": false,
+    "requires_credit_card": true,
+    "cost_notes": "Requires paid cloud GPU billing account with credit card on file; teams of 2 to 4 required.",
+    "eligible_regions": "Global except sanctioned countries",
+    "excluded_countries": [
+      "Cuba",
+      "Iran",
+      "North Korea",
+      "Syria",
+      "Russia"
+    ],
+    "topics": [
+      "voice-ai",
+      "gpu",
+      "realtime"
+    ],
+    "tracks": [
+      "Enterprise Voice Track"
+    ],
+    "deliverables": [
+      "Deployed GPU voice endpoint",
+      "GitHub repo",
+      "Demo video"
+    ],
+    "judging_criteria": [
+      "Latency",
+      "Scalability",
+      "Accuracy"
+    ],
+    "verified_date": "2026-12-18"
+  }
+]

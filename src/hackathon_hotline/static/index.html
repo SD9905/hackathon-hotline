@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hackathon Hotline — Twilio ConversationRelay + Gemini</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-dot"></div>
+      <div>
+        <h1>Hackathon Hotline</h1>
+        <p class="subtitle">Twilio ConversationRelay &middot; Gemini Voice AI Agent &middot; Track 1</p>
+      </div>
+    </div>
+    <div class="status-bar" id="healthBadges">
+      <span class="badge badge-neutral">Connecting&hellip;</span>
+    </div>
+  </header>
+
+  <main class="grid">
+    <!-- Left Column: Interactive ConversationRelay Simulator -->
+    <section class="panel simulator-panel">
+      <div class="panel-head">
+        <div>
+          <h2>ConversationRelay Simulator</h2>
+          <p class="panel-sub">Speaks exact Twilio <code>/ws</code> JSON protocol (<code>setup</code>, <code>prompt</code>, <code>interrupt</code>, <code>dtmf</code>)</p>
+        </div>
+        <div class="sim-controls">
+          <button id="btnConnect" class="btn btn-primary">Start Call</button>
+          <button id="btnHangup" class="btn btn-danger" disabled>End Call</button>
+        </div>
+      </div>
+
+      <div class="sim-meta">
+        <label>
+          Caller Number
+          <input id="simCaller" type="text" value="+972501234567" />
+        </label>
+        <div class="sim-state" id="simState">Idle</div>
+      </div>
+
+      <div class="quick-prompts">
+        <span class="label-sm">Quick Voice Prompts:</span>
+        <button class="chip" data-prompt="Find open zero-cost solo hackathons eligible from Israel.">Top $0 for Israel</button>
+        <button class="chip" data-prompt="Am I eligible for PICO Space Program from Israel solo with no credit card?">Check PICO (Israel)</button>
+        <button class="chip" data-prompt="Check my eligibility for Twilio Voice AI Hackathon from Israel solo with no credit card.">Check Twilio AI</button>
+        <button class="chip" data-prompt="Give me a three-step prep plan for Twilio Voice AI Hackathon.">3-Step Prep Plan</button>
+        <button class="chip" data-prompt="Text me an SMS recap for Twilio Voice AI Hackathon.">Send SMS Recap</button>
+      </div>
+
+      <div class="dtmf-row">
+        <span class="label-sm">DTMF Keypad:</span>
+        <button class="dtmf-btn" data-digit="1" disabled>1 &middot; Top $0</button>
+        <button class="dtmf-btn" data-digit="2" disabled>2 &middot; Eligibility</button>
+        <button class="dtmf-btn" data-digit="3" disabled>3 &middot; Deadlines</button>
+        <button class="dtmf-btn" data-digit="0" disabled>0 &middot; Help</button>
+        <button id="btnInterrupt" class="btn btn-warn" disabled>Interrupt (Barge-In)</button>
+      </div>
+
+      <form id="promptForm" class="prompt-form">
+        <input id="promptInput" type="text" placeholder="Type caller speech prompt and press Enter..." disabled />
+        <button id="btnSend" type="submit" class="btn btn-primary" disabled>Speak</button>
+      </form>
+
+      <div class="ws-wire">
+        <div class="wire-head">
+          <span>WebSocket Protocol Log (<code>/ws</code>)</span>
+          <button id="btnClearWire" class="btn-link" type="button">Clear</button>
+        </div>
+        <pre id="wireLog" class="wire-log">Click "Start Call" to open a Twilio ConversationRelay WebSocket session.</pre>
+      </div>
+    </section>
+
+    <!-- Right Column: Live Call Monitor -->
+    <section class="panel monitor-panel">
+      <div class="panel-head">
+        <div>
+          <h2>Live Call Monitor</h2>
+          <p class="panel-sub">Real-time transcript, Gemini tool calls, TTFT latency &amp; barge-in telemetry</p>
+        </div>
+        <div class="metrics-row" id="callMetrics">
+          <div class="metric"><span class="metric-val" id="mCalls">0</span><span class="metric-lbl">Calls</span></div>
+          <div class="metric"><span class="metric-val" id="mTtft">—</span><span class="metric-lbl">TTFT</span></div>
+          <div class="metric"><span class="metric-val" id="mTools">0</span><span class="metric-lbl">Tool Calls</span></div>
+          <div class="metric"><span class="metric-val" id="mInterrupts">0</span><span class="metric-lbl">Interrupts</span></div>
+        </div>
+      </div>
+
+      <div class="call-tabs" id="callTabs"></div>
+
+      <div class="monitor-split">
+        <div class="transcript-box">
+          <h3>Live Transcript</h3>
+          <div id="transcriptList" class="transcript-list">
+            <div class="empty">Waiting for an inbound Twilio call or simulator session&hellip;</div>
+          </div>
+        </div>
+        <div class="tools-box">
+          <h3>Deterministic Tool Calls</h3>
+          <div id="toolList" class="tool-list">
+            <div class="empty">Tool invocations (<code>search_hackathons</code>, <code>check_eligibility</code>, etc.) appear here live.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Width Bottom: Verified Hackathon Catalog Explorer -->
+    <section class="panel catalog-panel">
+      <div class="panel-head">
+        <div>
+          <h2>Verified Hackathon Catalog</h2>
+          <p class="panel-sub">Deterministic dataset queried by the voice agent &mdash; refreshed via <code>scripts/refresh_catalog.py</code></p>
+        </div>
+        <div class="catalog-filters">
+          <label class="toggle"><input type="checkbox" id="fltZero" /> $0 Only</label>
+          <label class="toggle"><input type="checkbox" id="fltSolo" /> Solo Allowed</label>
+          <label class="toggle"><input type="checkbox" id="fltIsrael" /> Israel Eligible</label>
+        </div>
+      </div>
+      <div id="catalogGrid" class="catalog-grid"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
